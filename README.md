@@ -10,6 +10,27 @@
 
 </div>
 
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3><a href="#경험과-수상">자격 3종</a></h3>
+      정보처리기사 · SQLD · ADsP
+    </td>
+    <td align="center" width="33%">
+      <h3><a href="#-eyes-on-u">10회 → 1회</a></h3>
+      Eyes On U · 사건 10건 조회 시 API 요청
+    </td>
+    <td align="center" width="33%">
+      <h3><a href="#-기억담아">60개 이상</a></h3>
+      기억담아 · REST API 구현
+    </td>
+  </tr>
+</table>
+
+</div>
+
 ## 프로젝트
 
 ### 🩵 Eyes On U
@@ -146,7 +167,8 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 | 2024.11 | 한국멀티미디어학회 **Best Paper Award** |
 
 **학력** · 서울여자대학교 디지털미디어학과 · 소프트웨어융합학과 복수전공  
-**자격·어학** · 정보처리기사 · SQLD · ADsP · TOEIC Speaking AL
+**자격** · **정보처리기사** · **SQLD** · **ADsP**  
+**어학** · TOEIC Speaking AL
 
 ## GitHub 활동
 

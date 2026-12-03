@@ -121,6 +121,65 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 </details>
 
+---
+
+### 🧡 GSCode
+
+**GS칼텍스 기업연계 프로젝트 · AI 기반 사내 업무 앱 개발·배포 플랫폼**
+
+`AI 에이전트 Skill` · `개발 가드레일`  
+**기술 스택** · Claude Code · Codex · MCP · Trivy
+
+> **GS칼텍스 최종 시연 완료**  
+> 현업 사용자가 AI와 업무 앱을 기획하고, 사내 규칙을 확인한 뒤 배포를 요청하는 흐름을 구현했습니다.
+
+<div align="center">
+
+<a href="https://hyemin-portfolio-3o5.pages.dev/#gs">
+  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/gs_screens.webp" alt="GSCode 플러그인과 배포 포털 진행 화면" />
+</a>
+
+</div>
+
+<details>
+<summary>구현 상세 보기</summary>
+
+- 기획 Skill과 관리자 문의 Skill을 작성하고, Claude Code와 Codex에서 동일한 절차를 따르도록 구성했습니다.
+- 복수 선택 질문에 응답할 수 있는 선택 UI를 MCP 서버로 구현했습니다.
+- 확인용 배포 전에 Trivy로 의존성 취약점을 검사하도록 구성했습니다.
+- 승인 단계에서는 도구 호출 흐름에서 사용자 확인을 받도록 설계했습니다.
+
+</details>
+
+---
+
+### 💙 TrendIn
+
+**국내외 키워드의 언급량 추이와 국가별 확산을 보여주는 트렌드 분석 서비스**
+
+`프론트엔드 주도` · `국가별 조회 API 구현`  
+**기술 스택** · React · TypeScript · TanStack Query · Spring Boot
+
+> **SSAFY 특화 프로젝트 우수상 · 서울 1반 2등**  
+> 여러 요청에서 동시에 토큰을 재발급할 때 정상 사용자가 로그아웃되는 문제를 해결했습니다.
+
+<div align="center">
+
+<a href="https://hyemin-portfolio-3o5.pages.dev/#trend">
+  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/trend_home.webp" alt="TrendIn 키워드 트렌드 분석 홈 화면" />
+</a>
+
+</div>
+
+<details>
+<summary>구현 상세 보기</summary>
+
+- 로그인·온보딩 화면과 국가별 트렌드 지도를 구현하고, 국가 기준으로 데이터를 조회하는 API를 추가했습니다.
+- TanStack Query로 데이터를 캐싱하고 로딩·오류·빈 결과를 화면에서 구분했습니다.
+- 동시 요청에서 토큰 재발급 Promise를 공유하고, 네트워크 오류와 토큰 거절을 구분해 세션을 처리했습니다.
+
+</details>
+
 ## 기술 스택
 
 | 분야 | 사용 기술 |

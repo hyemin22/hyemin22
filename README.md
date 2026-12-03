@@ -6,21 +6,32 @@
 
 [**포트폴리오 바로 보기 ↗**](https://hyemin-portfolio-3o5.pages.dev/)
 
+[프로젝트](#프로젝트) · [기술 스택](#기술-스택) · [경험과 수상](#경험과-수상) · [GitHub 활동](#github-활동)
+
 </div>
 
-## ✦ Featured Projects
+## 프로젝트
 
 ### 🩵 Eyes On U
 
 **AIoT 기반 실종자 탐색 관제 시스템**
 
+`Backend` · `Database` · `Infrastructure`  
+**기술 스택** · Spring Boot · MySQL · Spring Security · RabbitMQ · WebSocket
+
+> **사건 10건 조회 시 API 요청 10회 → 1회**  
+> 관제 화면에서 사건별로 조회하던 영상 분석 작업을 Bulk API로 한 번에 가져오도록 개선했습니다.
+
+<div align="center">
+
 <a href="https://hyemin-portfolio-3o5.pages.dev/#eyes">
   <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/eyes_route.webp" alt="Eyes On U 관제 화면과 추정 동선" />
 </a>
 
-`Backend` · `Database` · `Infrastructure`
+</div>
 
-**기술 스택** · Spring Boot · MySQL · Spring Security · RabbitMQ · WebSocket
+<details>
+<summary>구현 상세 보기</summary>
 
 CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 **데이터 흐름과 시스템 간 API 구조를 설계했습니다.**
@@ -33,7 +44,7 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 * 사건 10건 조회 기준 API 요청 **10회 → 1회**
 * Backend ↔ AI 간 API 해석 차이를 줄이기 위해 **요청·응답 규격 및 테스트 기준 문서화**
 
-<br>
+</details>
 
 ---
 
@@ -41,13 +52,22 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 **가족의 일상과 추억을 기록하고 공유하는 커뮤니티 서비스**
 
+`Backend Lead` · `Android` · `Planning`  
+**기술 스택** · Spring Boot · JPA · MySQL · AWS EC2 · Android
+
+> **REST API 60개 이상 구현**  
+> 가족 단위 데이터 공유 범위를 설계하고, 삭제 책임에 맞춰 ERD와 트랜잭션 경계를 정리했습니다.
+
+<div align="center">
+
 <a href="https://hyemin-portfolio-3o5.pages.dev/#gd">
   <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/gd_cover.webp" alt="기억담아 미션 만들기와 관리 화면" />
 </a>
 
-`Backend Lead` · `Android` · `Planning`
+</div>
 
-**기술 스택** · Spring Boot · JPA · MySQL · AWS EC2 · Android
+<details>
+<summary>구현 상세 보기</summary>
 
 기획부터 데이터 모델링, API 구현, 배포까지
 **서비스 백엔드 전반을 담당했습니다.**
@@ -63,7 +83,7 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 🏆 **한국멀티미디어학회 Best Paper Award**
 📄 **Software Copyright C-2024-055425**
 
-<br>
+</details>
 
 ---
 
@@ -71,13 +91,22 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 **사진 기반 식사 기록 및 AI 영양 분석 서비스**
 
+`Frontend`  
+**기술 스택** · Vue.js · Vite · Vitest · MSW
+
+> **목록 조회와 일시적 API 장애 대응**  
+> Cursor Pagination과 502 재시도 정책을 적용하고, Vitest와 MSW로 API 상태별 화면을 검증할 수 있는 환경을 구성했습니다.
+
+<div align="center">
+
 <a href="https://hyemin-portfolio-3o5.pages.dev/#snap">
   <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/snap_proto.webp" alt="SnapEat 홈 화면 프로토타입" />
 </a>
 
-`Frontend`
+</div>
 
-**기술 스택** · Vue.js · Vite · Vitest · MSW
+<details>
+<summary>구현 상세 보기</summary>
 
 * Vue 3 기반 화면 구현 및 Backend API 연동
 * 대량 데이터 조회를 위한 **Cursor Pagination** 적용
@@ -86,114 +115,39 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 * 서버에서 관리되는 데이터와 사용자 선택값을 분리해 상태 관리
 * 로딩 · 오류 · 빈 데이터 등 API 상태에 따른 UI 처리
 
-<br>
+</details>
 
-## ✦ What I Focus On
+## 기술 스택
 
-<div align="center">
+| 분야 | 사용 기술 |
+| --- | --- |
+| 백엔드 | Java · Spring Boot · Spring Security · JPA / Hibernate |
+| 데이터베이스 · 인프라 | MySQL · AWS EC2 · Jenkins |
+| 프론트엔드 · 모바일 | Vue.js · Android |
+| 협업 | Git · GitLab · Notion |
 
-<img src="https://img.shields.io/badge/Data%20Integrity-EEF2FF?style=for-the-badge&logoColor=6366F1"/>
-<img src="https://img.shields.io/badge/API%20Design-EDE9FE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Transaction-ECFDF5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Maintainability-DBEAFE?style=for-the-badge"/>
+<details>
+<summary>설계와 구현에서 중요하게 보는 것</summary>
 
-</div>
+- **데이터 정합성** · 데이터의 관계와 변경 책임을 명확하게 설계합니다.
+- **API 설계** · 시스템 간 계약과 데이터 흐름을 명확하게 정의합니다.
+- **트랜잭션** · 여러 변경 작업이 안전하게 처리되는 경계를 고민합니다.
+- **유지보수성** · 기능 구현 이후의 운영과 확장까지 고려합니다.
 
-<br>
+</details>
 
-* **Data Integrity** — 데이터의 관계와 변경 책임을 명확하게 설계합니다.
-* **API Design** — 시스템 간 계약과 데이터 흐름을 명확하게 정의합니다.
-* **Transaction** — 여러 변경 작업이 안전하게 처리되는 경계를 고민합니다.
-* **Maintainability** — 기능 구현 이후의 운영과 확장까지 고려합니다.
+## 경험과 수상
 
-<br>
+| 기간 | 경험 |
+| --- | --- |
+| 2026.01 ~ | Samsung Software·AI Academy For Youth **15기** |
+| 2025.09 ~ 2025.10 | **Toss Vision Assistant** |
+| 2024.12 | 소프트웨어 저작권 등록 **C-2024-055425** |
+| 2024.11 | 한국멀티미디어학회 **Best Paper Award** |
 
-## ✦ Tech Stack
+**학력** · 서울여자대학교 디지털미디어학과 · 소프트웨어융합학과 복수전공  
+**자격·어학** · 정보처리기사 · SQLD · ADsP · TOEIC Speaking AL
 
-### Backend
+## GitHub 활동
 
-<p>
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-<img src="https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-</p>
-
-### Database & Infra
-
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-</p>
-
-### Frontend & Mobile
-
-<p>
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-</p>
-
-### Collaboration
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-</p>
-
-<br>
-
-## ✦ Experience & Awards
-
-|         Period        | Experience                                    |
-| :-------------------: | --------------------------------------------- |
-|     **2026.01 —**     | Samsung Software·AI Academy For Youth **15기** |
-| **2025.09 — 2025.10** | **Toss Vision Assistant**                     |
-|      **2024.11**      | 🏆 한국멀티미디어학회 **Best Paper Award**             |
-|      **2024.12**      | 📄 Software Copyright **C-2024-055425**       |
-
-<br>
-
-## ✦ Education
-
-🎓 **서울여자대학교**
-
-* 디지털미디어학과
-* 소프트웨어융합학과 복수전공
-
-<br>
-
-## ✦ Certification
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/정보처리기사-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SQLD-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ADsP-10B981?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TOEIC%20Speaking-AL-3B82F6?style=for-the-badge"/>
-
-</div>
-
-<br>
-
-## ✦ GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hyemin22&show_icons=true&hide_border=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyemin22&layout=compact&hide_border=true"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### Build reliable systems from reliable data.
-
-데이터가 올바르게 흐르는 구조를 고민하고,
-사용자가 신뢰할 수 있는 서비스를 만들겠습니다.
-
-</div>
+[기여 그래프 보기 ↓](https://github.com/hyemin22#js-contribution-activity-description) · [저장소 둘러보기 ↗](https://github.com/hyemin22?tab=repositories)

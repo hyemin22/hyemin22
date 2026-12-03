@@ -7,6 +7,8 @@
 데이터의 흐름과 정합성을 고민하며
 **안정적으로 운영할 수 있는 서비스를 만드는 개발자입니다.**
 
+[**포트폴리오 바로 보기 ↗**](https://hyemin-portfolio-3o5.pages.dev/)
+
 <br>
 
 <img src="https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-6DB33F?style=flat-square"/>

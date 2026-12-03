@@ -2,12 +2,14 @@
 
 # Hyemin Ahn
 
+<a href="https://hyemin-portfolio-3o5.pages.dev/">
+  <img width="280" src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%B0%94%EB%A1%9C%20%EB%B3%B4%EA%B8%B0%20%E2%86%97-4338CA?style=for-the-badge" alt="포트폴리오 바로 보기 ↗" />
+</a>
+
 ### Backend Developer · Java & Spring Boot
 
 데이터의 흐름과 정합성을 고민하며
 **안정적으로 운영할 수 있는 서비스를 만드는 개발자입니다.**
-
-[**포트폴리오 바로 보기 ↗**](https://hyemin-portfolio-3o5.pages.dev/)
 
 <br>
 

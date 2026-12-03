@@ -125,10 +125,10 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 | 분야 | 사용 기술 |
 | --- | --- |
-| 백엔드 | Java · Spring Boot · Spring Security · JPA / Hibernate |
-| 데이터베이스 · 인프라 | MySQL · AWS EC2 · Jenkins |
-| 프론트엔드 · 모바일 | Vue.js · Android |
-| 협업 | Git · GitLab · Notion |
+| <img src="https://img.shields.io/badge/%EB%B0%B1%EC%97%94%EB%93%9C-4F46A5?style=flat" alt="백엔드" /> | **Java** · **Spring Boot** · Spring Security · JPA / Hibernate |
+| <img src="https://img.shields.io/badge/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%20%C2%B7%20%EC%9D%B8%ED%94%84%EB%9D%BC-15557A?style=flat" alt="데이터베이스 · 인프라" /> | **MySQL** · **AWS EC2** · Jenkins |
+| <img src="https://img.shields.io/badge/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%20%C2%B7%20%EB%AA%A8%EB%B0%94%EC%9D%BC-126855?style=flat" alt="프론트엔드 · 모바일" /> | **Vue.js** · Android |
+| <img src="https://img.shields.io/badge/%ED%98%91%EC%97%85-52617A?style=flat" alt="협업" /> | **Git** · GitLab · Notion |
 
 <details>
 <summary>설계와 구현에서 중요하게 보는 것</summary>
@@ -142,17 +142,25 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 ## 경험과 수상
 
+### 자격 · 어학
+
+<img src="https://img.shields.io/badge/%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EA%B8%B0%EC%82%AC-5143A6?style=for-the-badge" alt="정보처리기사" /> <img src="https://img.shields.io/badge/SQLD-8050AD?style=for-the-badge" alt="SQLD" /> <img src="https://img.shields.io/badge/ADsP-226785?style=for-the-badge" alt="ADsP" /> <img src="https://img.shields.io/badge/TOEIC%20Speaking-AL-15557A?style=for-the-badge" alt="TOEIC Speaking AL" />
+
+### 수상 · 등록
+
+> 🏆 **한국멀티미디어학회 Best Paper Award** · 2024.11  
+> 📄 **소프트웨어 저작권 등록 C-2024-055425** · 2024.12
+
+### 활동 · 학력
+
 | 기간 | 경험 |
 | --- | --- |
-| 2026.01 ~ | Samsung Software·AI Academy For Youth **15기** |
-| 2025.09 ~ 2025.10 | **Toss Vision Assistant** |
-| 2024.12 | 소프트웨어 저작권 등록 **C-2024-055425** |
-| 2024.11 | 한국멀티미디어학회 **Best Paper Award** |
+| **2026.01 ~** | Samsung Software·AI Academy For Youth **15기** |
+| **2025.09 ~ 2025.10** | **Toss Vision Assistant** |
 
-**학력** · 서울여자대학교 디지털미디어학과 · 소프트웨어융합학과 복수전공  
-**자격** · **정보처리기사** · **SQLD** · **ADsP**  
-**어학** · TOEIC Speaking AL
+🎓 **서울여자대학교** · 디지털미디어학과 · 소프트웨어융합학과 복수전공
 
 ## GitHub 활동
 
-[기여 그래프 보기 ↓](https://github.com/hyemin22#js-contribution-activity-description) · [저장소 둘러보기 ↗](https://github.com/hyemin22?tab=repositories)
+<a href="https://github.com/hyemin22#js-contribution-activity-description"><img src="https://img.shields.io/badge/%EA%B8%B0%EC%97%AC%20%EA%B7%B8%EB%9E%98%ED%94%84%20%EB%B3%B4%EA%B8%B0%20%E2%86%93-246051?style=for-the-badge" alt="기여 그래프 보기 ↓" /></a>
+<a href="https://github.com/hyemin22?tab=repositories"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C%20%EB%91%98%EB%9F%AC%EB%B3%B4%EA%B8%B0%20%E2%86%97-233A64?style=for-the-badge" alt="저장소 둘러보기 ↗" /></a>

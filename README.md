@@ -52,20 +52,20 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 ---
 
-### 💜 기억담아
+### 🧡 GSCode
 
-**가족의 일상과 추억을 기록하고 공유하는 커뮤니티 서비스**
+**GS칼텍스 기업연계 프로젝트 · AI 기반 사내 업무 앱 개발·배포 플랫폼**
 
-`Backend Lead` · `Android` · `Planning`  
-**기술 스택** · Spring Boot · JPA · MySQL · AWS EC2 · Android
+`AI 에이전트 Skill` · `개발 가드레일`  
+**기술 스택** · Claude Code · Codex · MCP · Trivy
 
-> **REST API 60개 이상 구현**  
-> 가족 단위 데이터 공유 범위를 설계하고, 삭제 책임에 맞춰 ERD와 트랜잭션 경계를 정리했습니다.
+> **GS칼텍스 최종 시연 완료**  
+> 현업 사용자가 AI와 업무 앱을 기획하고, 사내 규칙을 확인한 뒤 배포를 요청하는 흐름을 구현했습니다.
 
 <div align="center">
 
-<a href="https://hyemin-portfolio-3o5.pages.dev/#gd">
-  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/gd_cover.webp" alt="기억담아 미션 만들기와 관리 화면" />
+<a href="https://hyemin-portfolio-3o5.pages.dev/#gs">
+  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/gs_screens.webp" alt="GSCode 플러그인과 배포 포털 진행 화면" />
 </a>
 
 </div>
@@ -73,19 +73,10 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 <details>
 <summary>구현 상세 보기</summary>
 
-기획부터 데이터 모델링, API 구현, 배포까지
-**서비스 백엔드 전반을 담당했습니다.**
-
-* 사용자 · 가족 · 앨범 · 일기 · 위시리스트 · 게시글 등 주요 도메인 설계
-* 가족 ID를 기준으로 가족 구성원 간 데이터 공유 범위 설계
-* Spring Boot 기반 **REST API 60+ 구현**
-* 게시글 삭제 과정에서 잘못된 FK Cascade 설정으로 상위 앨범까지 삭제되는 문제 발견
-* 단순 Cascade 수정이 아닌 **데이터 소유 관계와 삭제 책임을 기준으로 ERD 재설계**
-* 앨범과 일기 등 연관 데이터 변경이 하나의 작업 단위로 처리되도록 **트랜잭션 경계 정의**
-* AWS EC2 기반 서버 배포
-
-🏆 **한국멀티미디어학회 Best Paper Award**
-📄 **Software Copyright C-2024-055425**
+- 기획 Skill과 관리자 문의 Skill을 작성하고, Claude Code와 Codex에서 동일한 절차를 따르도록 구성했습니다.
+- 복수 선택 질문에 응답할 수 있는 선택 UI를 MCP 서버로 구현했습니다.
+- 확인용 배포 전에 Trivy로 의존성 취약점을 검사하도록 구성했습니다.
+- 승인 단계에서는 도구 호출 흐름에서 사용자 확인을 받도록 설계했습니다.
 
 </details>
 
@@ -123,36 +114,6 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 ---
 
-### 🧡 GSCode
-
-**GS칼텍스 기업연계 프로젝트 · AI 기반 사내 업무 앱 개발·배포 플랫폼**
-
-`AI 에이전트 Skill` · `개발 가드레일`  
-**기술 스택** · Claude Code · Codex · MCP · Trivy
-
-> **GS칼텍스 최종 시연 완료**  
-> 현업 사용자가 AI와 업무 앱을 기획하고, 사내 규칙을 확인한 뒤 배포를 요청하는 흐름을 구현했습니다.
-
-<div align="center">
-
-<a href="https://hyemin-portfolio-3o5.pages.dev/#gs">
-  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/gs_screens.webp" alt="GSCode 플러그인과 배포 포털 진행 화면" />
-</a>
-
-</div>
-
-<details>
-<summary>구현 상세 보기</summary>
-
-- 기획 Skill과 관리자 문의 Skill을 작성하고, Claude Code와 Codex에서 동일한 절차를 따르도록 구성했습니다.
-- 복수 선택 질문에 응답할 수 있는 선택 UI를 MCP 서버로 구현했습니다.
-- 확인용 배포 전에 Trivy로 의존성 취약점을 검사하도록 구성했습니다.
-- 승인 단계에서는 도구 호출 흐름에서 사용자 확인을 받도록 설계했습니다.
-
-</details>
-
----
-
 ### 💙 TrendIn
 
 **국내외 키워드의 언급량 추이와 국가별 확산을 보여주는 트렌드 분석 서비스**
@@ -177,6 +138,45 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 - 로그인·온보딩 화면과 국가별 트렌드 지도를 구현하고, 국가 기준으로 데이터를 조회하는 API를 추가했습니다.
 - TanStack Query로 데이터를 캐싱하고 로딩·오류·빈 결과를 화면에서 구분했습니다.
 - 동시 요청에서 토큰 재발급 Promise를 공유하고, 네트워크 오류와 토큰 거절을 구분해 세션을 처리했습니다.
+
+</details>
+
+---
+
+### 💜 기억담아
+
+**가족의 일상과 추억을 기록하고 공유하는 커뮤니티 서비스**
+
+`Backend Lead` · `Android` · `Planning`  
+**기술 스택** · Spring Boot · JPA · MySQL · AWS EC2 · Android
+
+> **REST API 60개 이상 구현**  
+> 가족 단위 데이터 공유 범위를 설계하고, 삭제 책임에 맞춰 ERD와 트랜잭션 경계를 정리했습니다.
+
+<div align="center">
+
+<a href="https://hyemin-portfolio-3o5.pages.dev/#gd">
+  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/gd_cover.webp" alt="기억담아 미션 만들기와 관리 화면" />
+</a>
+
+</div>
+
+<details>
+<summary>구현 상세 보기</summary>
+
+기획부터 데이터 모델링, API 구현, 배포까지
+**서비스 백엔드 전반을 담당했습니다.**
+
+* 사용자 · 가족 · 앨범 · 일기 · 위시리스트 · 게시글 등 주요 도메인 설계
+* 가족 ID를 기준으로 가족 구성원 간 데이터 공유 범위 설계
+* Spring Boot 기반 **REST API 60+ 구현**
+* 게시글 삭제 과정에서 잘못된 FK Cascade 설정으로 상위 앨범까지 삭제되는 문제 발견
+* 단순 Cascade 수정이 아닌 **데이터 소유 관계와 삭제 책임을 기준으로 ERD 재설계**
+* 앨범과 일기 등 연관 데이터 변경이 하나의 작업 단위로 처리되도록 **트랜잭션 경계 정의**
+* AWS EC2 기반 서버 배포
+
+🏆 **한국멀티미디어학회 Best Paper Award**
+📄 **Software Copyright C-2024-055425**
 
 </details>
 

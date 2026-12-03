@@ -6,48 +6,17 @@
 
 [**포트폴리오 바로 보기 ↗**](https://hyemin-portfolio-3o5.pages.dev/)
 
-# Hyemin Ahn
-
-### Backend Developer · Java & Spring Boot
-
-데이터의 흐름과 정합성을 고민하며
-**안정적으로 운영할 수 있는 서비스를 만드는 개발자입니다.**
-
-<br>
-
-<img src="https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-6DB33F?style=flat-square"/>
-<img src="https://img.shields.io/badge/Interest-Data%20Integrity-6366F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-API%20%26%20Database-3B82F6?style=flat-square"/>
-
 </div>
-
-<br>
 
 ## ✦ Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/hyemin22/REPO_NAME_1">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hyemin22&repo=REPO_NAME_1&theme=transparent&hide_border=false"/>
-</a>
-
-<a href="https://github.com/hyemin22/REPO_NAME_2">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hyemin22&repo=REPO_NAME_2&theme=transparent&hide_border=false"/>
-</a>
-
-<br><br>
-
-<a href="https://github.com/hyemin22/REPO_NAME_3">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hyemin22&repo=REPO_NAME_3&theme=transparent&hide_border=false"/>
-</a>
-
-</div>
-
-<br>
 
 ### 🩵 Eyes On U
 
 **AIoT 기반 실종자 탐색 관제 시스템**
+
+<a href="https://hyemin-portfolio-3o5.pages.dev/#eyes">
+  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/eyes_route.webp" alt="Eyes On U 관제 화면과 추정 동선" />
+</a>
 
 `Backend` · `Database` · `Infrastructure`
 
@@ -75,6 +44,10 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 ### 💜 기억담아
 
 **가족의 일상과 추억을 기록하고 공유하는 커뮤니티 서비스**
+
+<a href="https://hyemin-portfolio-3o5.pages.dev/#gd">
+  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/gd_cover.webp" alt="기억담아 미션 만들기와 관리 화면" />
+</a>
 
 `Backend Lead` · `Android` · `Planning`
 
@@ -105,6 +78,10 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 ### 💚 SnapEat
 
 **사진 기반 식사 기록 및 AI 영양 분석 서비스**
+
+<a href="https://hyemin-portfolio-3o5.pages.dev/#snap">
+  <img width="650" src="https://hyemin-portfolio-3o5.pages.dev/wp/snap_proto.webp" alt="SnapEat 홈 화면 프로토타입" />
+</a>
 
 `Frontend`
 

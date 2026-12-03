@@ -20,11 +20,7 @@
 
 `Backend` · `Database` · `Infrastructure`
 
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square"/>
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square"/>
+**기술 스택** · Spring Boot · MySQL · Spring Security · RabbitMQ · WebSocket
 
 CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 **데이터 흐름과 시스템 간 API 구조를 설계했습니다.**
@@ -51,11 +47,7 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 `Backend Lead` · `Android` · `Planning`
 
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+**기술 스택** · Spring Boot · JPA · MySQL · AWS EC2 · Android
 
 기획부터 데이터 모델링, API 구현, 배포까지
 **서비스 백엔드 전반을 담당했습니다.**
@@ -85,10 +77,7 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 `Frontend`
 
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
-<img src="https://img.shields.io/badge/MSW-FF6A33?style=flat-square"/>
+**기술 스택** · Vue.js · Vite · Vitest · MSW
 
 * Vue 3 기반 화면 구현 및 Backend API 연동
 * 대량 데이터 조회를 위한 **Cursor Pagination** 적용

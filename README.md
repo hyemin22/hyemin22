@@ -155,7 +155,7 @@ CCTV, AI 서버, Backend, 관제 시스템이 연결되는 환경에서
 
 | 기간 | 경험 |
 | --- | --- |
-| **2026.01 ~** | Samsung Software·AI Academy For Youth **15기** |
+| **2026.01 ~ 2026.12** | Samsung Software·AI Academy For Youth **15기** |
 | **2025.09 ~ 2025.10** | **Toss Vision Assistant** |
 
 🎓 **서울여자대학교** · 디지털미디어학과 · 소프트웨어융합학과 복수전공

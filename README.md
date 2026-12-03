@@ -1,10 +1,12 @@
 <div align="center">
 
-# Hyemin Ahn
-
 <a href="https://hyemin-portfolio-3o5.pages.dev/">
-  <img width="280" src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%B0%94%EB%A1%9C%20%EB%B3%B4%EA%B8%B0%20%E2%86%97-4338CA?style=for-the-badge" alt="포트폴리오 바로 보기 ↗" />
+  <img width="800" src="https://github.com/user-attachments/assets/d8cdbbe0-7cc5-43f5-8f1d-9ce5b6b7ba71" alt="안혜민 포트폴리오 첫 화면" />
 </a>
+
+[**포트폴리오 바로 보기 ↗**](https://hyemin-portfolio-3o5.pages.dev/)
+
+# Hyemin Ahn
 
 ### Backend Developer · Java & Spring Boot
 

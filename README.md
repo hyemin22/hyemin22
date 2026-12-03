@@ -4,30 +4,13 @@
   <img width="800" src="https://github.com/user-attachments/assets/d8cdbbe0-7cc5-43f5-8f1d-9ce5b6b7ba71" alt="안혜민 포트폴리오 첫 화면" />
 </a>
 
+<a href="#경험과-수상"><img width="32%" src="https://github.com/user-attachments/assets/61c0a046-f0a2-41b0-a864-a4b3ed162eca" alt="보유 자격 3종 · 정보처리기사, SQLD, ADsP" /></a>
+<a href="#-eyes-on-u"><img width="32%" src="https://github.com/user-attachments/assets/b8af2146-1b61-4e9d-bbfd-77a0fca54081" alt="Eyes On U · 사건 10건 조회 API 요청 10회에서 1회로 감소" /></a>
+<a href="#-기억담아"><img width="32%" src="https://github.com/user-attachments/assets/65af4931-fe87-449e-a6d4-64c0f42a7559" alt="기억담아 · Spring Boot REST API 60개 이상 구현" /></a>
+
 [**포트폴리오 바로 보기 ↗**](https://hyemin-portfolio-3o5.pages.dev/)
 
 [프로젝트](#프로젝트) · [기술 스택](#기술-스택) · [경험과 수상](#경험과-수상) · [GitHub 활동](#github-활동)
-
-</div>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3><a href="#경험과-수상">자격 3종</a></h3>
-      정보처리기사 · SQLD · ADsP
-    </td>
-    <td align="center" width="33%">
-      <h3><a href="#-eyes-on-u">10회 → 1회</a></h3>
-      Eyes On U · 사건 10건 조회 시 API 요청
-    </td>
-    <td align="center" width="33%">
-      <h3><a href="#-기억담아">60개 이상</a></h3>
-      기억담아 · REST API 구현
-    </td>
-  </tr>
-</table>
 
 </div>
 
